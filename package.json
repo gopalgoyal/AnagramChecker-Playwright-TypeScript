@@ -1,0 +1,30 @@
+{
+  "name": "playwright-bdd-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable Playwright and TypeScript BDD test framework",
+  "scripts": {
+    "bdd:generate": "bddgen",
+    "test": "bddgen && playwright test",
+    "test:logic": "bddgen && playwright test --grep @logic",
+    "test:ui": "bddgen && playwright test --grep @ui",
+    "test:api": "bddgen && playwright test --grep @api",
+    "test:database": "bddgen && playwright test --grep @database",
+    "test:headed": "bddgen && playwright test --headed",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "demo-server": "tsx demo-server.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@types/node": "latest",
+    "@types/pg": "latest",
+    "playwright-bdd": "latest",
+    "tsx": "latest",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "dotenv": "latest",
+    "pg": "latest"
+  }
+}

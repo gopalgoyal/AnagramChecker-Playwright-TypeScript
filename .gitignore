@@ -1,0 +1,8 @@
+node_modules/
+.vs/
+playwright-report/
+test-results/
+.features-gen/
+blob-report/
+coverage/
+.env
